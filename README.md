@@ -1,7 +1,8 @@
 # Capstone Project: Interactive Systems (Team 2 Prototype)
 
 > **Testing Note:** To test the prototype, follow the instructions in the presentation. The live prototype uses predefined, generic responses rather than dynamic AI endpoints.
-> This was a Group Project containing 5 people in the course Designing Interactive Systems at KIT.
+
+> **Contributor Note:** This was a Group Project containing 5 people in the course Designing Interactive Systems at KIT.
 
 ---
 
